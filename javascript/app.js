@@ -21,8 +21,7 @@ function sendNotification() {
         }, 5000);
 
         // Send POST request to backend with JSON payload
-        fetch('https://b-notification.vercel.app
-/notify', {
+        fetch('https://b-notification.vercel.app/notify', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
